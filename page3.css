@@ -1,0 +1,118 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle, #001f4d, #003366);
+    color:#00ff00; /* lightsaber green text */
+    text-align:center;
+}
+
+.navbar{
+    background:#222;
+    padding:10px;
+}
+
+.navbar a{
+    color:#00ff00; /* navbar links lightsaber green */
+    margin:0 10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.navbar a:hover, .navbar a.active{
+    color:#ffcc00;
+}
+
+.container{
+    padding:30px 20px; /* increased vertical spacing */
+}
+
+h1,h2,label,p{
+    margin:20px 0; /* vertical spacing */
+    line-height:1.5; /* better readability */
+    color:#00ff00; /* all text lightsaber green */
+}
+
+.btn, .btn-warning{
+    padding:10px 20px;
+    margin:15px;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn{
+    background:#ffcc00;
+    color:#222;
+}
+
+.btn:hover{
+    background:#ffaa00;
+}
+
+.btn-warning{
+    background:#ff4444;
+    color:white;
+}
+
+.btn-warning:hover{
+    background:#ff0000;
+}
+
+.dropdown{
+    padding:8px;
+    border-radius:5px;
+    margin-bottom:25px;
+}
+
+canvas{
+    max-width:900px; /* 1.5 times original width */
+    max-height:600px; /* 1.25 times original height */
+    margin:30px auto;
+    display:block;
+    background:rgba(255,255,255,0.05);
+    border-radius:10px;
+    border:2px solid #00ff00; /* bordered box for graphs */
+    padding:15px;
+}
+
+ul{
+    text-align:left;
+    max-width:800px;
+    margin:25px auto;
+    color:#00ff00; /* ensure list text is lightsaber green */
+}
+
+.bounce-text{
+    display:inline-block;
+    animation:bounce 1s ease infinite alternate;
+}
+
+@keyframes bounce{
+    0%{transform: translateY(0);}
+    50%{transform: translateY(-10px);}
+    100%{transform: translateY(0);}
+}
+
+.center{
+    text-align:center;
+}
+
+table{
+    width:90%;
+    margin:25px auto;
+    border-collapse: collapse;
+    color:#00ff00; /* table text lightsaber green */
+}
+
+th, td{
+    border:1px solid #00ff00; /* table border lightsaber green */
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background: rgba(0,255,0,0.2); /* semi-transparent header */
+}

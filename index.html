@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PowerPact - Home</title>
+<link rel="stylesheet" href="page1.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="page1.js" defer></script>
+</head>
+<body class="page1">
+
+<nav class="navbar">
+    <a href="index.html" class="active">Home</a>
+    <a href="page2.html">Compare Areas</a>
+    <a href="page3.html">Equalizer</a>
+    <a href="page4.html">Analyze CF</a>
+    <a href="page5.html">About Us</a>
+</nav>
+
+<header>
+    <h1 class="bounce-text">PowerPact — Energy Usage Equalizer</h1>
+    <br>
+    <p class="bounce-text">Developed by ∞ InfinityX, visualizing electricity usage & downtime across major Indian cities.</p>
+</header>
+
+<section class="charts">
+    <h2 class="bounce-text">Real-time electricity usage — Major Indian Cities (MW)</h2>
+    <canvas id="realTimeUsageChart"></canvas>
+    <div class="center">
+        <button onclick="location.href='page2.html'" class="btn">Compare the Usage</button>
+    </div>
+
+    <h2 class="bounce-text">Electricity Down Time in Major Cities (Weekly & Monthly)</h2>
+    <canvas id="downtimeChart"></canvas>
+</section>
+
+<footer>
+    <p class="center bounce-text">InfinityX</p>
+</footer>
+
+</body>
+</html>

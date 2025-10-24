@@ -1,0 +1,80 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle, #9ae5c8, #a6e79a);
+    color:#ff0000; /* dark black text everywhere */
+    text-align:center;
+}
+
+.navbar{
+    background:#222;
+    padding:10px;
+}
+
+.navbar a{
+    color:#fefefe; /* navbar links black */
+    margin:0 10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover, .navbar a.active{
+    color:#c503f6;
+}
+
+header{
+    padding:20px;
+}
+
+h1, h2, p{
+    margin:10px 0;
+    color:#000000; /* ensure headings and paragraphs are black */
+}
+
+h2.powerpact-heading{
+    color:#000000; /* specifically for PowerPact heading text */
+}
+
+.btn{
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#ffcc00;
+    color:#000000; /* button text black */
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:hwb(186 29% 0%);
+}
+
+canvas{
+    max-width:1400px; /* 1.5 times original width */
+    max-height:900px; /* increased height 1.25 times */
+    margin:30px auto;
+    display:block;
+    background:rgba(255,255,255,0.05);
+    border-radius:10px;
+    border:3px solid #000000; /* bordered box for charts */
+    padding:15px;
+}
+
+.center{
+    text-align:center;
+}
+
+/* Bounce text animation */
+.bounce-text{
+    display:inline-block;
+    animation:bounce 1s ease infinite alternate;
+}
+
+@keyframes bounce{
+    0%{transform: translateY(0);}
+    50%{transform: translateY(-10px);}
+    100%{transform: translateY(0);}
+}

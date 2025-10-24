@@ -1,0 +1,88 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle, #2c7a2c, #145214);
+    color:#00ffff; /* set all text to cyan */
+    text-align:center;
+}
+
+.navbar{
+    background:#222;
+    padding:10px;
+}
+
+.navbar a{
+    color:#f8fc05; /* navbar links cyan */
+    margin:0 10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.navbar a:hover, .navbar a.active{
+    color:#ffcc00;
+}
+
+.container{
+    padding:30px 20px; /* increased padding for vertical alignment */
+}
+
+h1, h2, label, p{
+    margin:20px 0; /* more space between headings and texts for vertical alignment */
+    line-height:1.5; /* better line spacing */
+    color:#00ffff; /* ensure headings and paragraphs are cyan */
+}
+
+.btn{
+    padding:10px 20px;
+    margin:15px;
+    border:none;
+    border-radius:10px;
+    background:#ffcc00;
+    color:#222;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#00f2ff;
+}
+
+.dropdown{
+    padding:8px;
+    border-radius:5px;
+    margin-bottom:25px;
+}
+
+canvas{
+    max-width:900px; /* 1.5 times original width */
+    max-height:600px; /* 1.25 times original height */
+    margin:30px auto;
+    display:block;
+    background:rgb(233, 240, 233);
+    border-radius:10px;
+    border:3px solid #f10000; /* optional border for clarity */
+    padding:15px;
+}
+/* Chart.js text inside graph as black */
+canvas text, 
+canvas .chartjs-render-monitor {
+    color: #000000 !important; /* axis, labels, legends black */
+}
+
+/* Bounce text animation */
+.bounce-text{
+    display:inline-block;
+    animation:bounce 1s ease infinite alternate;
+}
+
+@keyframes bounce{
+    0%{transform: translateY(0);}
+    50%{transform: translateY(-10px);}
+    100%{transform: translateY(0);}
+}
+
+.center{
+    text-align:center;
+}

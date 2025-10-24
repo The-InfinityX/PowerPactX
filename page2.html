@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compare Areas - PowerPact</title>
+<link rel="stylesheet" href="page2.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="page2.js" defer></script>
+</head>
+<body class="page2">
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="page4.html">Analyze CF</a>
+    <a href="page3.html">Equalizer</a>
+    <a href="page5.html">About Us</a>
+</nav>
+
+<section class="container">
+    <h1 class="bounce-text">Compare Electricity Usage Across Cities</h1>
+    <br
+
+    <button id="gpsBtn" class="btn">Select Location Using GPS</button>
+    <br>
+    <br>
+
+    <label for="citySelect">Select City:</label>
+    <select id="citySelect" class="dropdown">
+        <option value="delhi">Delhi</option>
+        <option value="mumbai">Mumbai</option>
+        <option value="bengaluru">Bengaluru</option>
+        <option value="chennai">Chennai</option>
+        <option value="kolkata">Kolkata</option>
+    </select>
+    <br>
+
+    <h2 class="bounce-text">Electricity Usage in Different Parts of City (kWh)</h2>
+    <canvas id="electricityChart"></canvas>
+
+    <h2 class="bounce-text">Daily Power Outage Time (Hours)</h2>
+    <canvas id="outageChart"></canvas>
+
+    <div class="center">
+        <button onclick="location.href='page3.html'" class="btn">Go for Equalizer →</button>
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Equalizer - PowerPact</title>
+<link rel="stylesheet" href="page3.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="page3.js" defer></script>
+</head>
+<body class="page3">
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="page2.html">Compare Areas</a>
+    <a href="page4.html">Analyze CF</a>
+    <a href="page5.html">About Us</a>
+</nav>
+
+<section class="container">
+    <h1 class="bounce-text">Energy Usage Equalizer</h1>
+    <br>
+
+    <label for="equalizerCitySelect">Select City:</label>
+    <br>
+    <select id="equalizerCitySelect" class="dropdown">
+        <option value="delhi">Delhi</option>
+        <option value="mumbai">Mumbai</option>
+        <option value="bengaluru">Bengaluru</option>
+        <option value="chennai">Chennai</option>
+        <option value="kolkata">Kolkata</option>
+    </select>
+    <br>
+
+    <h2 class="bounce-text">Extra Electricity Needed to Cover Outages (kW)</h2>
+    <canvas id="extraElectricityChart"></canvas>
+
+    <h2 class="bounce-text">Area-wise Suggestions & Preventive Measures</h2>
+    <ul id="areaSuggestions">
+        <li>Upgrade transformers in high-outage areas</li>
+        <li>Install smart meters</li>
+        <li>Shift load from high to low usage areas</li>
+    </ul>
+
+    <h2 class="bounce-text">High Electricity Usage Companies</h2>
+    <table>
+        <thead>
+            <tr><th>Company</th><th>Monthly Usage (MW)</th><th>Action</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Company X</td><td>1200</td><td><button class="btn-warning" onclick="issueWarning('Company X')">Issue a Warning</button></td></tr>
+            <tr><td>Company Y</td><td>900</td><td><button class="btn-warning" onclick="issueWarning('Company Y')">Issue a Warning</button></td></tr>
+            <tr><td>Company Z</td><td>1500</td><td><button class="btn-warning" onclick="issueWarning('Company Z')">Issue a Warning</button></td></tr>
+        </tbody>
+    </table>
+
+    <div class="center">
+        <button onclick="location.href='page4.html'" class="btn">Analyze Carbon Footprint →</button>
+    </div>
+</section>
+
+</body>
+</html>

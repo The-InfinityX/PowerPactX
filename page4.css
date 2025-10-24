@@ -1,0 +1,62 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle, #fff176, #fbc02d);
+    color:#a4d415; /* lightsaber green text */
+    text-align:center;
+}
+
+.navbar{
+    background:#222;
+    padding:10px;
+}
+
+.navbar a{
+    color:#00ff00; /* navbar links lightsaber green */
+    margin:0 10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.navbar a:hover, .navbar a.active{
+    color:#ff6600;
+}
+
+.container{
+    padding:30px 20px; /* increased vertical spacing */
+}
+
+h1,h2,label,p,ul{
+    margin:20px 0; /* vertical spacing */
+    line-height:1.5; /* better readability */
+    color:#04d6f6; /* all text lightsaber green */
+}
+
+.dropdown{
+    padding:8px;
+    border-radius:5px;
+    margin-bottom:25px;
+}
+
+canvas{
+    max-width:900px; /* 1.5 times original width */
+    max-height:600px; /* 1.25 times original height */
+    margin:30px auto;
+    display:block;
+    background:rgba(122, 234, 221, 0.963);
+    border-radius:10px;
+    border:2px solid #0713ed; /* bordered box for graphs */
+    padding:15px;
+}
+
+.bounce-text{
+    display:inline-block;
+    animation:bounce 1s ease infinite alternate;
+}
+
+@keyframes bounce{
+    0%{transform: translateY(0);}
+    50%{transform: translateY(-10px);}
+    100%{transform: translateY(0);}
+}
